@@ -1,7 +1,0 @@
-dash
-pandas
-plotly
-ccxt
-yfinance
-requests
-gunicorn
